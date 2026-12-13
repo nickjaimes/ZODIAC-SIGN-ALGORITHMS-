@@ -555,3 +555,12 @@ https://img.shields.io/badge/WATCH-Introduction%20Video-red
 Powered by DeepSeek AI Research Technology • © 2025 Zodiac OS Foundation
 
 </div>
+
+## Index
+
+The documents in this repository, in reading order:
+
+1. `1. Here's a comprehensive set of Python modules implementing zodiac sign algorithms for multi-domain applications:`
+2. `2.ZODIAC FEDORA CORE OS - Integrating Fedora, Trinity AI, and Eagle Eye`
+3. `3. TECHNICAL IMPLEMENTATION`
+4. `4. COMPREHENSIVE WHITEPAPER`
